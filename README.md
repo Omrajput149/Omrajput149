@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Om 👋
 
-<!--
-**Omrajput149/Omrajput149** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA 3rd Year Student
+💻 Aspiring Web Developer
+🌱 Currently Learning Web Development
+🚀 Interested in Building Real-World Projects
 
-Here are some ideas to get you started:
+🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- Python
+- PHP
+- C#
+- Git & GitHub
+- prompt engineering
+- ai
+- 
+
+📌 My Projects
+
+- Face Emotion Detection
+- Jewellery Shopping Website
+- AI Chatbot
+- Student Attendance Management System
+
+🎯 Career Goals
+
+Looking for Web Development Internship opportunities and growing as a developer.
+
+📫 Connect With Me
+
+- LinkedIn: [https://www.linkedin.com/in/om-awaghade-75347844b/]
+- Email:{omawaghade111@gmail.com}
